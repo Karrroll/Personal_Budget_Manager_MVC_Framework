@@ -1,0 +1,12 @@
+{
+    "name": "user/personal_budget_manager_mvc_framework",
+    "description": "A PHP aplication for tracking incomes/expenses",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Karol Jurzec",
+            "email": "karol.jurzec.programista@gmail.com"
+        }
+    ],
+    "require": {}
+}
